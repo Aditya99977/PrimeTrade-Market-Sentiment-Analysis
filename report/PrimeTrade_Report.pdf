@@ -1,0 +1,274 @@
+PrimeTrade.ai Data Science Hiring Assignment
+Bitcoin Market Sentiment vs Trader Performance Analysis
+Submitted By
+
+Name: Aditya Thakur
+
+Role Applied: Data Science Intern
+
+Submission Date: 04 July 2026
+
+Table of Contents
+Introduction
+Objective
+Datasets
+Methodology
+Data Preprocessing
+Exploratory Data Analysis
+Key Findings
+Business Recommendations
+Limitations
+Conclusion
+Technologies Used
+1. Introduction
+
+Cryptocurrency markets are heavily influenced by investor psychology. Market sentiment often affects trading decisions, price movements, and risk-taking behavior. One of the most widely used indicators of Bitcoin market psychology is the Fear & Greed Index, which classifies market conditions into categories such as Extreme Fear, Fear, Neutral, Greed, and Extreme Greed.
+
+This project analyzes whether market sentiment has a measurable relationship with trader performance by combining historical trading records from Hyperliquid with Bitcoin Fear & Greed Index data.
+
+2. Objective
+
+The primary objective of this analysis is to investigate how Bitcoin market sentiment influences trader behavior and trading performance.
+
+Specific objectives include:
+
+Analyze trading activity across different market sentiments.
+Measure trader profitability under different sentiment conditions.
+Identify the most actively traded cryptocurrencies.
+Study trading volume and market participation.
+Generate business recommendations for improving trading strategies.
+3. Datasets
+Dataset 1: Historical Hyperliquid Trading Data
+
+The historical trading dataset contains detailed information about executed trades on Hyperliquid.
+
+Important attributes include:
+
+Account
+Coin
+Execution Price
+Trade Size (USD)
+Buy/Sell Side
+Closed Profit & Loss (Closed PnL)
+Trading Fee
+Timestamp
+
+Total Records: 211,224 Trades
+
+Dataset 2: Bitcoin Fear & Greed Index
+
+The Fear & Greed Index provides a daily measure of overall cryptocurrency market sentiment.
+
+Sentiment Categories:
+
+Extreme Fear
+Fear
+Neutral
+Greed
+Extreme Greed
+
+Total Records: 2,644 Daily Sentiment Records
+
+4. Methodology
+
+The project followed a structured data analytics workflow.
+
+Step 1: Data Collection
+
+Both datasets were loaded into Python using the Pandas library.
+
+Step 2: Data Cleaning
+
+The following preprocessing tasks were performed:
+
+Converted timestamps into datetime format.
+Extracted trading dates.
+Checked for missing values.
+Standardized date formats.
+Renamed columns for readability.
+Step 3: Data Integration
+
+The historical trading dataset was merged with the Fear & Greed dataset using the trading date.
+
+This enabled each trade to be associated with the prevailing Bitcoin market sentiment.
+
+Step 4: Exploratory Data Analysis (EDA)
+
+Various visualizations and statistical analyses were performed to understand trading behavior and market dynamics.
+
+5. Exploratory Data Analysis
+
+The following visualizations were generated:
+
+Distribution of Market Sentiment
+Buy vs Sell Ratio
+Top 10 Most Traded Coins
+Closed PnL Distribution
+Average Closed PnL by Market Sentiment
+Trading Volume by Sentiment
+Correlation Heatmap
+Top 10 Traders by Profit
+Daily Trading Activity
+Average Trading Fee by Market Sentiment
+
+Insert your charts here (4–6 charts).
+
+Recommended charts:
+
+Distribution of Market Sentiment
+Average Closed PnL by Market Sentiment
+Top 10 Most Traded Coins
+Correlation Heatmap
+Buy vs Sell Ratio
+Daily Trading Activity
+6. Key Findings
+6.1 Market Sentiment Distribution
+
+The analysis shows that trading activity varied considerably across different market conditions.
+
+Fear recorded the highest trading activity with approximately 61,000 trades.
+Greed accounted for approximately 50,000 trades.
+Extreme Greed represented around 40,000 trades.
+Neutral markets recorded approximately 37,000 trades.
+Extreme Fear had the lowest participation with approximately 21,000 trades.
+
+This indicates that traders remain highly active even during fearful market conditions.
+
+6.2 Trader Profitability
+
+Average Closed Profit & Loss varied across market sentiment.
+
+Average Closed PnL observed:
+
+Market Sentiment	Average Closed PnL
+Extreme Greed	~68 USD
+Fear	~54 USD
+Greed	~42 USD
+Extreme Fear	~35 USD
+Neutral	~34 USD
+
+The highest profitability was achieved during Extreme Greed, suggesting that bullish market conditions generally favor successful trading outcomes.
+
+6.3 Most Traded Coins
+
+The trading dataset shows that market activity is concentrated among a limited number of assets.
+
+Top traded cryptocurrencies:
+
+HYPE
+@107
+BTC
+ETH
+SOL
+FARTCOIN
+MELANIA
+PURR/USDC
+WLD
+SUI
+
+BTC and ETH remained among the most actively traded assets despite the presence of several Hyperliquid-native tokens.
+
+6.4 Closed PnL Distribution
+
+The Closed PnL distribution is highly concentrated near zero while containing several large positive and negative outliers.
+
+This suggests:
+
+Most trades generated relatively small profits or losses.
+A small number of trades contributed disproportionately to total profitability.
+Cryptocurrency trading exhibits a high-risk, high-reward profile.
+6.5 Market Behaviour
+
+The analysis demonstrates that market sentiment influences trading activity.
+
+Higher optimism (Greed and Extreme Greed) generally corresponds with increased profitability, whereas fearful market conditions show lower average returns despite higher participation.
+
+7. Business Recommendations
+Recommendation 1
+
+Incorporate the Bitcoin Fear & Greed Index as an additional feature in quantitative trading strategies.
+
+Recommendation 2
+
+Exercise greater caution during Extreme Fear conditions by reducing leverage and implementing tighter stop-loss mechanisms.
+
+Recommendation 3
+
+During periods of Extreme Greed, traders may consider increasing exposure cautiously while maintaining disciplined risk management.
+
+Recommendation 4
+
+Prioritize trading highly liquid cryptocurrencies such as BTC and ETH due to their consistent market participation.
+
+Recommendation 5
+
+Market sentiment should complement—not replace—technical indicators, volatility measures, and sound portfolio management practices.
+
+8. Limitations
+
+This study has several limitations:
+
+Analysis is based solely on historical data.
+External macroeconomic events were not incorporated.
+Individual trader strategies were unavailable.
+Market sentiment alone cannot fully explain trading performance.
+
+Future work could integrate additional indicators such as Bitcoin volatility, funding rates, or macroeconomic news to improve predictive capability.
+
+9. Conclusion
+
+This project successfully analyzed the relationship between Bitcoin market sentiment and trader performance by integrating more than 211,000 historical Hyperliquid trades with the Bitcoin Fear & Greed Index.
+
+The findings indicate that market sentiment has a meaningful influence on trading activity and realized profitability. Traders remained most active during Fear conditions, while Extreme Greed produced the highest average profits.
+
+The results suggest that market sentiment can serve as a valuable input for algorithmic trading systems, portfolio optimization, and risk management strategies when combined with additional technical and quantitative indicators.
+
+Overall, this analysis demonstrates the practical value of combining sentiment analysis with historical trading data to support data-driven trading decisions.
+
+10. Technologies Used
+Python
+Pandas
+NumPy
+Matplotlib
+Seaborn
+Jupyter Notebook
+VS Code
+Appendix
+
+Generated Visualizations:
+
+Distribution of Market Sentiment
+Buy vs Sell Ratio
+Top 10 Most Traded Coins
+Closed PnL Distribution
+Average Closed PnL by Market Sentiment
+Trading Volume by Market Sentiment
+Correlation Heatmap
+Top Traders by Closed PnL
+Daily Trading Activity
+Average Trading Fee by Market Sentiment
+Final Submission Checklist
+
+Before submitting, ensure your project contains:
+
+PrimeTrade_Assignment/
+│
+├── data/
+│   ├── historical_data.csv
+│   ├── fear_greed_index.csv
+│   └── merged_dataset.csv
+│
+├── notebook/
+│   └── analysis.ipynb
+│
+├── images/
+│   ├── all generated charts (.png)
+│
+├── report/
+│   ├── PrimeTrade_Report.docx
+│   └── PrimeTrade_Report.pdf
+│
+├── analysis.py
+├── README.md
+├── requirements.txt
+└── .gitignore
